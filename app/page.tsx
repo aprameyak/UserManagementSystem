@@ -9,29 +9,6 @@ const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "https://5lq0esn5el.exec
 const MAX_RETRIES = 3;
 const RETRY_DELAY = 1000; // 1 second
 
-// API Response Types
-interface ApiError {
-  message: string;
-  code?: string;
-  statusCode?: number;
-}
-
-interface ApiResponse<T> {
-  statusCode: number;
-  body: string;
-  headers: {
-    [key: string]: string;
-  };
-}
-
-interface LambdaResponse<T> {
-  statusCode: number;
-  body: T;
-  headers: {
-    [key: string]: string;
-  };
-}
-
 interface User {
   userId: string;
   username: string;
