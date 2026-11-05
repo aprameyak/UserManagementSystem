@@ -5,7 +5,7 @@ import type { CSSProperties } from 'react';
 import { FaEdit, FaTrash, FaUserPlus } from 'react-icons/fa';
 
 // API Configuration
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "https://5lq0esn5el.execute-api.us-east-1.amazonaws.com";
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "https://user-management-api.aprameyak.workers.dev";
 const MAX_RETRIES = 3;
 const RETRY_DELAY = 1000; // 1 second
 

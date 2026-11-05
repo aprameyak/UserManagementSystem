@@ -2,13 +2,12 @@
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white&style=for-the-badge)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
-![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?logo=amazon-aws&logoColor=white&style=for-the-badge)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?logo=amazon-dynamodb&logoColor=white&style=for-the-badge)
-![API Gateway](https://img.shields.io/badge/API%20Gateway-F29100?logo=amazon-aws&logoColor=white&style=for-the-badge)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white&style=for-the-badge)
+![Cloudflare D1](https://img.shields.io/badge/Cloudflare%20D1-F38020?logo=cloudflare&logoColor=white&style=for-the-badge)
 
 ## About
 
-A full-stack web application for managing user data, built with Next.js, TypeScript, and AWS Lambda. The app allows users to perform full CRUD operations with a responsive interface and real-time updates.
+A full-stack web application for managing user data, built with Next.js, TypeScript, and Cloudflare Workers. The app allows users to perform full CRUD operations with a responsive interface and real-time updates.
 
 ## Features
 
@@ -29,6 +28,7 @@ A full-stack web application for managing user data, built with Next.js, TypeScr
 - CSS
 
 ### Backend
-- AWS Lambda  
-- DynamoDB  
-- API Gateway
+- Cloudflare Workers (`backend/`)  
+- Cloudflare D1 (SQLite)
+
+To run the API locally: `cd backend && npx wrangler d1 migrations apply ums-db --local && npx wrangler dev`, then set `NEXT_PUBLIC_API_URL=http://localhost:8787`.

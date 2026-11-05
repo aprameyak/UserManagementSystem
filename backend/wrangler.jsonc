@@ -1,0 +1,13 @@
+{
+  "name": "user-management-api",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-03",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ums-db",
+      "database_id": "7e25a523-f8e4-4784-9fcc-5f580b188464",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
